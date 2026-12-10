@@ -4,17 +4,13 @@
 
 Explore my interactive cybersecurity portfolio, featuring my projects, technical skills, professional experience, security research interests and certifications.
 
-\<p align="center">
-&#x20; \<a href="[https://mansi422-dot.github.io/mansi-cyber-portfolio/](https://mansi422-dot.github.io/mansi-cyber-portfolio/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore-Interactive%20Cybersecurity%20Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore-Interactive%20Cybersecurity%20Portfolio-00BFFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Explore my cybersecurity portfolio"/>
-&#x20; \</a>
-\</p>
+[![Explore Interactive Cybersecurity Portfolio](https://img.shields.io/badge/Explore-Interactive%20Cybersecurity%20Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mansi422-dot.github.io/mansi-cyber-portfolio/)
 
-\<p align="center">
-&#x20; \<a href="[https://mansi422-dot.github.io/mansi-cyber-portfolio/](https://mansi422-dot.github.io/mansi-cyber-portfolio/)">🌐 Interactive Portfolio\</a>
-&#x20; \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://mansi422-dot.github.io/](https://mansi422-dot.github.io/)">💻 Existing GitHub Dashboard\</a>
-\</p>
+<p align="center">
+  <a href="https://mansi422-dot.github.io/mansi-cyber-portfolio/">🌐 Interactive Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://mansi422-dot.github.io/">💻 Existing GitHub Dashboard</a>
+</p>
 
 ---
 
@@ -28,7 +24,7 @@ Interested in security engineering, application security, vulnerability research
 
 Currently building security-focused projects, strengthening my technical foundations and exploring the intersection of cybersecurity and AI.
 
-\<br>
+<br>
 
 ```bash
 $ cat red_team.sh
@@ -40,7 +36,7 @@ $ cat red_team.sh
 - 🔴 Web security: OWASP Top 10, XSS, SQLi, IDOR and API security fundamentals
 - 🔴 Tools: Burp Suite, Nmap, FFUF, Nuclei, Subfinder, httpx, Nessus, Wireshark and Metasploit
 
-\<br>
+<br>
 
 ```bash
 $ cat blue_team.sh
@@ -52,7 +48,7 @@ $ cat blue_team.sh
 - 🔵 Learning MITRE ATT&CK, security monitoring and investigation workflows
 - 🔵 Building **AnalystOne** — a SOC-focused project 🚧
 
-\<br>
+<br>
 
 ```bash
 $ cat engineering.sh
@@ -65,9 +61,9 @@ $ cat engineering.sh
 - 💻 **AI & Data:** RAG pipelines, embeddings, vector search and LLM integration
 - 💻 **Tools:** Git, GitHub, Docker and development environments
 
-\<br>
+<br>
 
-\<div align="center">
+<div align="center">
 
 ### 🏆 `nmap -sV skills.local`
 
@@ -78,9 +74,9 @@ $ cat engineering.sh
 | `25/tcp`  | 🟡 filtered | `security-operations`  | Splunk, Wazuh, SIEM, SOAR concepts |
 | `22/tcp`  | 🟡 filtered | `automation-and-core`  | Linux, Bash, Python, C++, Git      |
 
-\</div>
+</div>
 
-\<br>
+<br>
 
 ```bash
 $ cat projects.log
@@ -97,7 +93,7 @@ $ cat projects.log
 
 *Explore individual project details, technologies and available repositories in my portfolio.*
 
-\<br>
+<br>
 
 ```bash
 $ cat experience.log
@@ -107,21 +103,21 @@ $ cat experience.log
 - **Security Research Intern** — BloggersCon Vision | Feb–Jul 2025
 - **Web Development Intern** — Plasmid | Jun–Aug 2024
 
-\<br>
+<br>
 
-\<div align="center">
+<div align="center">
 
 ### 📡 Live Stats
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Mansi422-dot&show_icons=true&theme=transparent&title_color=4ade80&text_color=e9f2ec&icon_color=56d9c7&bg_color=00000000&border_color=233029&hide_border=false&count_private=true](https://github-readme-stats.vercel.app/api?username=Mansi422-dot\&show_icons=true\&theme=transparent\&title_color=4ade80\&text_color=e9f2ec\&icon_color=56d9c7\&bg_color=00000000\&border_color=233029\&hide_border=false\&count_private=true)" height="165" alt="GitHub statistics"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi422-dot&layout=compact&theme=transparent&title_color=4ade80&text_color=e9f2ec&bg_color=00000000&border_color=233029&hide_border=false](https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi422-dot\&layout=compact\&theme=transparent\&title_color=4ade80\&text_color=e9f2ec\&bg_color=00000000\&border_color=233029\&hide_border=false)" height="165" alt="Most used programming languages"/>
+<img src="[https://github-readme-stats.vercel.app/api?username=Mansi422-dot&show_icons=true&theme=transparent&title_color=4ade80&text_color=e9f2ec&icon_color=56d9c7&bg_color=00000000&border_color=233029&hide_border=false&count_private=true](https://github-readme-stats.vercel.app/api?username=Mansi422-dot\&show_icons=true\&theme=transparent\&title_color=4ade80\&text_color=e9f2ec\&icon_color=56d9c7\&bg_color=00000000\&border_color=233029\&hide_border=false\&count_private=true)" height="165" alt="GitHub statistics"/> <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi422-dot&layout=compact&theme=transparent&title_color=4ade80&text_color=e9f2ec&bg_color=00000000&border_color=233029&hide_border=false](https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi422-dot\&layout=compact\&theme=transparent\&title_color=4ade80\&text_color=e9f2ec\&bg_color=00000000\&border_color=233029\&hide_border=false)" height="165" alt="Most used programming languages"/>
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Mansi422-dot&theme=dark&hide_border=true&background=00000000&ring=4ade80&fire=f5b942&currStreakLabel=4ade80&sideLabels=8ea299&dates=5a6b63](https://github-readme-streak-stats.herokuapp.com/?user=Mansi422-dot\&theme=dark\&hide_border=true\&background=00000000\&ring=4ade80\&fire=f5b942\&currStreakLabel=4ade80\&sideLabels=8ea299\&dates=5a6b63)" height="165" alt="GitHub contribution streak"/>
+<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Mansi422-dot&theme=dark&hide_border=true&background=00000000&ring=4ade80&fire=f5b942&currStreakLabel=4ade80&sideLabels=8ea299&dates=5a6b63](https://github-readme-streak-stats.herokuapp.com/?user=Mansi422-dot\&theme=dark\&hide_border=true\&background=00000000\&ring=4ade80\&fire=f5b942\&currStreakLabel=4ade80\&sideLabels=8ea299\&dates=5a6b63)" height="165" alt="GitHub contribution streak"/>
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Mansi422-dot&theme=matrix&no-frame=true&margin-w=8&column=4&row=1](https://github-profile-trophy.vercel.app/?username=Mansi422-dot\&theme=matrix\&no-frame=true\&margin-w=8\&column=4\&row=1)" height="110" alt="GitHub profile trophies"/>
+<img src="[https://github-profile-trophy.vercel.app/?username=Mansi422-dot&theme=matrix&no-frame=true&margin-w=8&column=4&row=1](https://github-profile-trophy.vercel.app/?username=Mansi422-dot\&theme=matrix\&no-frame=true\&margin-w=8\&column=4\&row=1)" height="110" alt="GitHub profile trophies"/>
 
-\</div>
+</div>
 
-\<br>
+<br>
 
 ```bash
 $ cat hall_of_fame.log
@@ -129,7 +125,7 @@ $ cat hall_of_fame.log
 
 🎖️ Responsible disclosure acknowledgements and recognition associated with organizations including **University of Strasbourg, Wageningen University, CERT-In, SWITCH-CERT, UC Berkeley and Duke University**.
 
-\<br>
+<br>
 
 ```bash
 $ cat beyond_the_code.sh
@@ -139,16 +135,15 @@ $ cat beyond_the_code.sh
 
 *I believe in keeping a balance — always learning, always exploring.*
 
-\<br>
+<br>
 
-\<div align="center">
+<div align="center">
 
 ### 📡 `connect --to mansi`
 
 
-\
 
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111814,100:0a0e0c&height=60&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:111814,100:0a0e0c\&height=60\&section=footer)" width="100%" alt="Footer"/>
+<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111814,100:0a0e0c&height=60&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:111814,100:0a0e0c\&height=60\&section=footer)" width="100%" alt="Footer"/>
 
-\</div>
+</div>
